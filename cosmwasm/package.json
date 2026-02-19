@@ -15,10 +15,10 @@
     "dotenv": "^16.4.5"
   },
   "dependencies": {
-    "@cosmjs/cosmwasm-stargate": "^0.32.3",
+    "@cosmjs/cosmwasm-stargate": "^0.38.1",
     "@cosmjs/encoding": "^0.32.4",
-    "@cosmjs/proto-signing": "^0.32.3",
-    "@cosmjs/stargate": "^0.32.3",
+    "@cosmjs/proto-signing": "^0.38.1",
+    "@cosmjs/stargate": "^0.38.1",
     "cosmjs-types": "^0.9.0",
     "viem": "^2.19.4"
   }
